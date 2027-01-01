@@ -1,0 +1,32 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+backend/.env
+backend/_uploads/
+
+# Node
+node_modules/
+dist/
+frontend/.env
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Local databases and imported data
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+backend/_sqlite_databases/
+
+# Generated files and editor settings
+*.tsbuildinfo
+*.log
+.vscode/
+.DS_Store
+Thumbs.db
